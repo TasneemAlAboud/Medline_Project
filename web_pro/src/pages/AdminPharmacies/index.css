@@ -1,0 +1,58 @@
+#textpharmacy{
+    width: 20%;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: rgb(228, 226, 226);
+   border-radius: 10px;
+}
+#span{
+    position: relative;
+    border-radius: 50px;
+    display:flex;
+
+   
+}
+.imgphar{
+    width: 350px;
+    height: 270px;
+}
+#logophar{
+    position: absolute;
+    width: 60px;
+    height: 60px;
+   right: 35%;
+   border-radius: 10px;
+}
+#Phname{
+    font-weight: bolder;
+    padding-left: 8px;
+    
+}
+
+#Phphone{
+    color: rgb(151, 16, 204);
+    font-weight: bolder;
+    padding-left: 5px;
+    padding-bottom: 5px;
+    
+}
+#PhAddress{
+    color: green;
+    font-weight: bolder;
+    padding-bottom: 10px;
+    padding-left: 5px;
+    
+  
+}
+#divFav{
+    display: flex;
+    float: right;
+   
+}
+#btnFav{
+    border: none;
+    background-color: transparent;
+    
+}
+#icFav{
+    color: red;
+}

@@ -1,0 +1,97 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+.medicine{
+      position: relative;
+      
+    background-size: cover;
+    background-position: center;
+    background-size: 1000px;
+    width: 99%;
+     
+}
+.navv{
+    position: fixed;
+    width: 100%;
+    background-color: rgb(35, 126, 168);
+    background-size: cover;
+    z-index: 9999;
+}
+   
+    
+.showpharmacy{
+    padding-top: 15px;
+}
+
+.medicine-content{
+    position: absolute;
+    background: transparent;
+    align-items: center;
+    color: #000;
+    text-align: center;
+    line-height: 25px;
+    letter-spacing: 2.5px;
+   
+}
+#textcard{
+padding-right: 500px;
+padding-top: 20px;
+}
+#card{
+    width: 90%;
+    background: skyblue;
+    border: 2px #000 solid;
+}
+cardbody{
+    background: #fff;
+}
+.medicine-content .title{
+    color: #000;
+    font-size: 55px;
+    text-transform: uppercase;
+   
+    /* color: rgb(255, 255, 255); */
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#imagemedicine{
+width: 380px;
+height: 200px;
+display:flex;
+float:left
+
+
+}
+.ongoo{
+    color: #000;
+    font-size: 55px;
+    text-transform: uppercase;
+    padding-top: 100px;
+    padding-left:50px;
+   padding-bottom: 40px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;  
+}
+.Searchhdiv{
+    position: relative;
+
+  
+}
+.Searchh{
+    position: absolute;
+   
+   bottom: 10%;
+    left: 15%;
+  width: 70%;  
+  border: 2px blue solid;
+  border-radius: 7px;
+  
+}
+#icSearchh{
+ position: absolute;
+ left: 82%;
+ bottom: 2%;
+
+}
+

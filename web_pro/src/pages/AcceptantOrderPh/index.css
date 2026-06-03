@@ -1,0 +1,20 @@
+.accepttitle{
+    color: #000;
+    font-size: 55px;
+    text-transform: uppercase;
+    padding-top: 100px;
+    padding-left:200px;
+   padding-bottom: 40px;
+    /* color: rgb(255, 255, 255); */
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;  
+}
+/* .onGo{
+    background-color: rgb(227, 232, 233);
+    height: 100%;
+    background-size: cover;
+    background-repeat:repeat ;
+} */
+.tableheader{
+    background-color: #343a40;
+    color: white;
+}

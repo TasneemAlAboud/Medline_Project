@@ -1,0 +1,44 @@
+  .homeprofile{
+    /* background: url('../../components/Assets/load5.jpg'); */
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+  
+  }
+  
+  .sid{
+    position: fixed;
+    padding-top: 0px;
+    z-index: 99999;
+}
+  
+  .profilee{
+ width: 99%;
+ padding-top: 150px;
+ padding-left: 450px;
+ justify-content: center;
+ align-items: center;
+ 
+
+  }
+  #emailpro{
+    width: 450px;
+    background-color: rgb(40, 135, 179);
+    border-radius: 50px;
+    height: 64px;
+  
+  
+  }
+  #proimg{
+    width: 250px;
+    height: 240px;
+    border-radius: 120px;
+    margin-bottom: 5px;
+    margin-left:90px ;
+    margin-top: -60px;
+  }
+  #pencil{
+float: right;
+ font-size: smaller;
+  }
+

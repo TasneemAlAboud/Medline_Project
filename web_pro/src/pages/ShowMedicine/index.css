@@ -1,0 +1,177 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+.medicine{
+      position: relative;
+      
+    background-size: cover;
+    background-position: center;
+    background-size: 1000px;
+    width: 100%;
+     
+}
+.navv{
+    position: fixed;
+    width: 100%;
+    background-color: rgb(35, 126, 168);
+    background-size: cover;
+    z-index: 9999;
+}
+   
+    
+.showpharmacy{
+    padding-top: 15px;
+}
+
+.mediciine-content{
+    position: absolute;
+   
+    width: 90%;
+    align-items: center;
+    color: #000;
+    text-align: center;
+    line-height: 25px;
+    letter-spacing: 2.5px;
+}
+#btadds{
+    font-size: 12px;
+    width: 100px;
+    margin-left:1000px;
+      margin-bottom: -15px;
+    
+   }
+   #form{
+    background-color: rgb(11, 133, 182);
+    position: fixed;
+    top: 80px;
+    left: 450px;
+    width: 35%;
+    z-index: 999;
+    border: 2px solid rgba(255,255,255,.2);
+    backdrop-filter: blur(30px);
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+    
+    border-radius: 10px;
+   
+  }
+
+#textcardC{
+padding-right: 420px;
+padding-top: 10px;
+color: mediumvioletred;
+font-weight: bolder;
+font-size: 17px;
+}
+
+#textcardP{
+ padding-right: 450px;
+ padding-top: 10px;
+ color: green;
+ font-weight: bolder;
+    }
+
+#textcardQ{
+ padding-right: 450px;
+ padding-top: 10px;
+ color: rgb(167, 29, 29);
+ font-weight: bolder;
+
+        }
+
+
+#texttitle{
+    padding-right: 430px;
+    font-weight: bolder;
+    padding-top: 20px;
+    
+}
+#carrd{
+    width: 90%;
+    background: skyblue;
+ 
+    margin-left: 10px;
+    border: 2px solid rgba(255,255,255,.2);
+    backdrop-filter: blur(30px);
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+    border-radius: 15px;
+}
+cardbody{
+    background: #fff;
+}
+.mediciine-content .titleM{
+    color: #000;
+    font-size: 55px;
+    text-transform: uppercase;
+    padding-top: 100px;
+    align-items: center;
+    padding-right: 100px;
+   
+    /* color: rgb(255, 255, 255); */
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#imagemediciine{
+width: 380px;
+height: 220px;
+display:flex;
+float:left;
+border: 2px solid transparent;
+border-radius: 15px;
+padding-top: -10px;
+padding-right: 5px;
+
+
+}
+
+#btttdelete{
+    display: flex;
+    float: right;
+    margin-left: 100px;
+   border: none;
+  
+   
+}
+#quantity{
+    width: 60px;
+    border: 2px transparent solid;
+    border-radius: 5px;
+    background-color: white;
+    height: 40px;
+
+   
+}
+#quantitydiv{
+   float: right; 
+   padding-top: 10px;
+   padding-right:50px;
+}
+.Searchdiv{
+    position: relative;
+  
+}
+.Search{
+    position: absolute;
+    top: 20%;
+    left: 15%;
+  width: 60%;  
+  border: 2px blue solid;
+  border-radius: 7px;
+  
+}
+#icSearch{
+ position: absolute;
+ left: 72%;
+
+}
+#btnsearch{
+   position: absolute;
+   left: 73%; 
+   top: -8px;
+   width: 70px;
+   height: 40px;
+   
+   
+   
+}

@@ -1,0 +1,75 @@
+.ongoi{
+    color: #000;
+    font-size: 55px;
+    text-transform: uppercase;
+    padding-top: 100px;
+    padding-left:500px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;  
+}
+#dd{
+    margin-left: 20px;
+}
+#bttaccept{
+    font-size: 12px;
+    width: 120px;
+    height: 45px;
+    margin-left:870px;
+    margin-bottom: -15px;
+    
+   }
+   #bttdelete{
+    font-size: 12px;
+    width: 120px;
+    height: 45px;
+    margin-left:1000px;
+    margin-top: -45px;
+    
+   }
+   .cartuserorder{
+width: 80%;
+   }
+   .accept-btn {
+    float: right;
+    margin-right: 10px;
+  }
+  
+  .delete-btn {
+    float: right;
+  }
+  #namespan{
+    margin-right: 20px;
+  }
+  #companyspan{
+    margin-right: 20px;
+
+}
+#quantityspan{
+
+}
+#cardcol{
+    height:50px;
+}
+#imgcard{
+    height: 60px;
+}
+#bodycard{
+    height: 80px;
+}
+#tit{
+font-size: 15px;
+}
+#Comtxt{
+font-size: 12px;
+padding: 0px;
+margin-bottom: -0.5px;
+margin-top: -6px;
+font-weight: 700;
+color: rgb(14, 160, 50);
+}
+#Quantxt{
+    font-size: 12px;
+    padding: 0px;
+    font-weight: 700;
+    color:rgb(139, 51, 9) ;
+    }
+    /* mediumvioletred rgb(167, 29, 29) */

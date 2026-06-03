@@ -1,0 +1,9 @@
+#yourprofile{
+    position:absolute;
+    left: 38%;
+    transform: translate(-35%,-50%);
+    height:0px;
+    max-height:50px;
+    width: 80%;
+    top: 20%;
+}

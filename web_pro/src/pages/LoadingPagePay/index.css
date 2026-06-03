@@ -1,0 +1,59 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.loadingpage{
+   background: url('../../components/Assets/pp.jpg');
+    background-size: cover;
+    height: 639px;
+    position: relative;
+}
+#GoPharme2{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px; 
+    padding-left: 20px; 
+    color: #000;
+  
+    
+}  
+#ok{
+    text-decoration: none;
+    background: rgb(24, 71, 126);
+        color: #fff;
+        width: 15%;
+        height: 50px;
+        margin-right: 10px;
+        border-radius: 5px;
+        border: solid rgb(24, 71, 126);
+    }    
+  
+
+.loadingpage-content{
+    position: absolute;
+    padding-top: 175px;
+    padding-right: 130px;
+    color: #fff;
+    text-align: center;
+    line-height: 25px;
+    letter-spacing: 2px;
+}
+
+.loadingpage-content .title{
+    color: #000;
+    font-size: 55px;
+    text-transform: lowercase;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.loadingpage-content p{
+    color: #000;
+    font-size: large;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 540;
+}
+
+#imgload{
+    width:80px;
+    height: 80px;
+    border-radius: 50px solid;
+}

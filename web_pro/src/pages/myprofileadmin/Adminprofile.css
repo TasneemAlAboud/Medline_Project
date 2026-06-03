@@ -1,0 +1,29 @@
+  .homeprofille{
+    background-size: cover;
+    background-repeat: no-repeat;
+    background: url('../../components/Assets/pp.jpg');
+    height: 100vh;
+  
+  }
+  
+  .sid{
+    position: fixed;
+    padding-top: 0px;
+    z-index: 99999;
+}
+  
+  .profile{
+ width: 99%;
+ padding-top: 70px;
+ padding-left: 450px;
+ justify-content: center;
+ align-items: center;
+ 
+
+  }
+  #emailpro{
+    width: 450px;
+    margin-bottom: 10px;
+  
+  }
+

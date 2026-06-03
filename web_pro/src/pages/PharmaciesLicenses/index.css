@@ -1,0 +1,26 @@
+#btaccept{
+    font-size: 12px;
+    width: 180px;
+    height: 45px;
+    margin-left:800px;
+    margin-bottom: -15px;
+    
+   }
+   #btdelete{
+    font-size: 12px;
+    width: 180px;
+    height: 45px;
+    margin-left:1000px;
+    margin-top: -30px;
+    
+   }
+   #carrd{
+    width: 90%;
+    background: skyblue;
+ 
+    margin-left: 10px;
+    border: 2px solid rgba(255,255,255,.2);
+    backdrop-filter: blur(30px);
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+    border-radius: 15px;
+}
